@@ -1,16 +1,37 @@
-# React + Vite
+# 🎷 Saxophone - Premium Music Dashboard UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Saxophone is a modern, premium music dashboard interface built from scratch using **React** and **Tailwind CSS v4**. It features a high-fidelity, dark-mode aesthetic inspired by modern streaming applications, focusing strictly on pixel-perfect frontend engineering, responsive design, and fluid layouts.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [View Live Site](https://ayushtriescode.github.io/Saas-Landing-Page/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Glassmorphism Navigation:** Blurs and transparent background states utilizing Tailwind's advanced backdrop filters for a premium UI feel.
+* **Three-Zone Persistent Footer:** A balanced, fixed-position playback console handling track info, media controls, and volume utilities via robust Flexbox structure.
+* **Interactive Components:** Features custom hover micro-interactions, styled range inputs, and simulated playback progress indicators.
+* **Fully Responsive:** Adapts seamlessly across mobile, tablet, and desktop viewports using utility-first fluid grids.
+* **Clean Vector Icons:** Powered by `lucide-react` for crisp, scalable UI iconography.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+* **Framework:** React
+* **Styling:** Tailwind CSS v4
+* **Icons:** Lucide React
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Ensure you have [Node.js](https://nodejs.org/) installed on your machine.
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/ayushtriescode/Saas-Landing-Page.git](https://github.com/ayushtriescode/Saas-Landing-Page.git)
